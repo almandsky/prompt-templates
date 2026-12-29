@@ -1,4 +1,4 @@
-### Updated 5-Column (6-View) Mecha Concept Sheet Prompt Template (`21:9`)
+### Generate Robot design image (`21:9`)
 
 > Anime cel-shaded mecha production concept sheet for a tactical combat robot (`[ARCHETYPE, e.g., agile duelist / airborne shield guardian / heavy siege walker]`), rendered in a clean, crisp studio illustration style with sharp dark-ink technical linework and two-tone cel-shading on a solid matte dark charcoal-navy background with no grid lines, no borders, and no text labels. All four full-body figures share the exact same scale, proportions, and ground line, organized into five clean, evenly spaced columns from left to right:
 > 1. **Column 1 (Far Left):** a full-body front three-quarter view standing in a clean neutral heroic pose without handheld weapons blocking the armor;
